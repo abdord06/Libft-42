@@ -6,12 +6,12 @@
 /*   By: aredouan <aredouan@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/16 21:09:49 by aredouan          #+#    #+#             */
-/*   Updated: 2025/10/18 16:54:51 by aredouan         ###   ########.fr       */
+/*   Updated: 2025/10/21 22:36:17 by aredouan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
-#include <stdio.h>
+// #include <stdio.h>
 
 static int	count_(char const *s, char c)
 {
@@ -97,7 +97,7 @@ char	**ft_split(char const *s, char c)
 // {
 // 	char	**result;
 // 	int		i;
-// 	char	str1[] = "  agf fdna  v ";
+// 	char	str1[] = "  hello word \"hello\" h ";
 // 	result = ft_split(str1, ' ');
 // 	i = 0;
 // 	while (result[i])

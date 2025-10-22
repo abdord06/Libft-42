@@ -6,7 +6,7 @@
 /*   By: aredouan <aredouan@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/14 16:31:52 by aredouan          #+#    #+#             */
-/*   Updated: 2025/10/15 12:59:01 by aredouan         ###   ########.fr       */
+/*   Updated: 2025/10/21 18:43:59 by aredouan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,6 +16,8 @@ int	ft_strncmp(const char *s1, const char *s2, size_t n)
 {
 	size_t	i;
 
+	if (!s1 && !s2)
+		return (0);
 	i = 0;
 	while (i < n && s1[i] == s2[i] && s1[i] && s2[i])
 		i++;

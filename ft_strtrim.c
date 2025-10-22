@@ -6,7 +6,7 @@
 /*   By: aredouan <aredouan@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/15 22:09:48 by aredouan          #+#    #+#             */
-/*   Updated: 2025/10/18 18:18:58 by aredouan         ###   ########.fr       */
+/*   Updated: 2025/10/21 21:18:01 by aredouan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -53,6 +53,7 @@ char	*ft_strtrim(char const *s1, char const *set)
 	done[i] = '\0';
 	return (done);
 }
+
 // int main()
 // {
 // 	char *s = "00-Hello, wor-l-";

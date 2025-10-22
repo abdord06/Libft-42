@@ -6,7 +6,7 @@
 /*   By: aredouan <aredouan@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/17 19:01:07 by aredouan          #+#    #+#             */
-/*   Updated: 2025/10/18 17:03:36 by aredouan         ###   ########.fr       */
+/*   Updated: 2025/10/21 17:37:26 by aredouan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -31,3 +31,8 @@ void	ft_putnbr_fd(int n, int fd)
 	c = n % 10 + '0';
 	write(fd, &c, 1);
 }
+
+// int main()
+// {
+// 	int fd = open("text.txt", WR)
+// }

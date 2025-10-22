@@ -6,11 +6,10 @@
 /*   By: aredouan <aredouan@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/15 17:54:02 by aredouan          #+#    #+#             */
-/*   Updated: 2025/10/18 16:47:56 by aredouan         ###   ########.fr       */
+/*   Updated: 2025/10/21 17:35:44 by aredouan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stdlib.h>
 #include "libft.h"
 
 char	*ft_strdup(const char *s)

@@ -6,13 +6,13 @@
 /*   By: aredouan <aredouan@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/14 16:19:51 by aredouan          #+#    #+#             */
-/*   Updated: 2025/10/18 15:50:26 by aredouan         ###   ########.fr       */
+/*   Updated: 2025/10/21 22:34:19 by aredouan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stdlib.h>
+#include "libft.h"
 
-char	*strrchr(const char *s, int c)
+char	*ft_strrchr(const char *s, int c)
 {
 	int			i;
 	const char	*p;
@@ -21,13 +21,13 @@ char	*strrchr(const char *s, int c)
 	p = NULL;
 	while (s[i])
 	{
-		if (s[i] == c)
+		if ((unsigned char)s[i] == (unsigned char)c)
 		{
 			p = s + i;
 		}
 		i++;
 	}
-	if (c == '\0')
+	if ((unsigned char)c == '\0')
 		return ((char *)(s + i));
 	return ((char *)p);
 }

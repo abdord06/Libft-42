@@ -6,12 +6,11 @@
 /*   By: aredouan <aredouan@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/14 16:51:41 by aredouan          #+#    #+#             */
-/*   Updated: 2025/10/18 15:51:56 by aredouan         ###   ########.fr       */
+/*   Updated: 2025/10/21 22:09:53 by aredouan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stdlib.h>
-// #include <stdio.h>
+#include "libft.h"
 
 void	*ft_memchr(const void *s, int c, size_t n)
 {

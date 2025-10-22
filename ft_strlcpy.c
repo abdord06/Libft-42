@@ -6,11 +6,11 @@
 /*   By: aredouan <aredouan@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/14 15:22:45 by aredouan          #+#    #+#             */
-/*   Updated: 2025/10/14 16:11:33 by aredouan         ###   ########.fr       */
+/*   Updated: 2025/10/21 22:17:03 by aredouan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stdlib.h>
+#include "libft.h"
 
 size_t	ft_strlcpy(char *dst, const char *src, size_t dstsize)
 {

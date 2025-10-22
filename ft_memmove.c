@@ -6,28 +6,26 @@
 /*   By: aredouan <aredouan@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/14 14:54:43 by aredouan          #+#    #+#             */
-/*   Updated: 2025/10/18 18:16:42 by aredouan         ###   ########.fr       */
+/*   Updated: 2025/10/21 22:20:29 by aredouan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stdlib.h>
+#include "libft.h"
 
 void	*ft_memmove(void *dest, const void *src, size_t n)
 {
 	unsigned char		*d;
-	const unsigned char	*s;
+	unsigned char		*s;
 	size_t				i;
 
+	if (!dest && !src)
+		return (NULL);
 	d = (unsigned char *)dest;
-	s = (const unsigned char *)src;
+	s = (unsigned char *)src;
 	i = 0;
 	if (s > d)
 	{
-		while (i < n)
-		{
-			d[i] = s[i];
-			i++;
-		}
+		dest = ft_memcpy(dest, src, n);
 	}
 	else
 	{
@@ -40,3 +38,13 @@ void	*ft_memmove(void *dest, const void *src, size_t n)
 	}
 	return (dest);
 }
+
+// int main(void)
+// {
+// 	char str[] = "Hello World";
+
+// 	memmove(str + 6, str, 1);
+
+// 	printf("%s\n", str);
+// 	return (0);
+// }
