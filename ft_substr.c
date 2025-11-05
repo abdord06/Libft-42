@@ -6,7 +6,7 @@
 /*   By: aredouan <aredouan@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/15 18:19:01 by aredouan          #+#    #+#             */
-/*   Updated: 2025/10/21 17:35:30 by aredouan         ###   ########.fr       */
+/*   Updated: 2025/10/28 18:52:56 by aredouan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,6 +19,8 @@ char	*ft_substr(const char *s, unsigned int start, size_t len)
 	size_t		len_s;
 	char		*sub;
 
+	if (!s)
+		return (NULL);
 	len_s = ft_strlen(s);
 	i = 0;
 	if (start >= len_s)
@@ -40,8 +42,8 @@ char	*ft_substr(const char *s, unsigned int start, size_t len)
 // int main()
 // {
 //     char *str = "Hello, world!";
-//     char *sub = ft_substr(str, 56, 5);
-//     printf("%s\n", sub); // Output: world
+//     char *sub = ft_substr(str, 7, 5);
+//     printf("%s\n", sub);
 //     free(sub);
 //     return 0;
 // }

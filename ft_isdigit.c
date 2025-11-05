@@ -6,9 +6,11 @@
 /*   By: aredouan <aredouan@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/14 00:46:17 by aredouan          #+#    #+#             */
-/*   Updated: 2025/10/14 01:08:11 by aredouan         ###   ########.fr       */
+/*   Updated: 2025/10/24 18:44:36 by aredouan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
+#include "libft.h"
 
 int	ft_isdigit(int c)
 {

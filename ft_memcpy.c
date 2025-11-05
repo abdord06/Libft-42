@@ -6,7 +6,7 @@
 /*   By: aredouan <aredouan@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/14 14:34:55 by aredouan          #+#    #+#             */
-/*   Updated: 2025/10/21 22:09:30 by aredouan         ###   ########.fr       */
+/*   Updated: 2025/10/28 20:00:51 by aredouan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,8 +20,10 @@ void	*ft_memcpy(void *dest, const void *src, size_t n)
 
 	if (!dest && !src)
 		return (NULL);
+	if (dest == src || n == 0)
+		return (dest);
 	d = (unsigned char *)dest;
-	s = (unsigned char *)src;
+	s = (const unsigned char *)src;
 	i = 0;
 	while (i < n)
 	{
@@ -30,3 +32,18 @@ void	*ft_memcpy(void *dest, const void *src, size_t n)
 	}
 	return (dest);
 }
+
+// #include <stdio.h>
+// #include <stdlib.h>
+// #include <string.h>
+// int main(void)
+// {
+// 	char *src;
+// 	char *dest;
+// 	dest = malloc (10);
+// 	src = "Hello, World!";
+// 	dest = memcpy(dest, src, 5);
+// 	dest[5] = '\0';
+// 	printf("%s\n", dest);
+// 	return (0);
+// }

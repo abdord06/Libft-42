@@ -6,9 +6,11 @@
 /*   By: aredouan <aredouan@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/14 16:09:33 by aredouan          #+#    #+#             */
-/*   Updated: 2025/10/15 12:57:38 by aredouan         ###   ########.fr       */
+/*   Updated: 2025/10/24 18:45:54 by aredouan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
+#include "libft.h"
 
 int	ft_tolower(int c)
 {

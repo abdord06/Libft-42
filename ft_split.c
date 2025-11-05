@@ -6,7 +6,7 @@
 /*   By: aredouan <aredouan@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/16 21:09:49 by aredouan          #+#    #+#             */
-/*   Updated: 2025/10/21 22:36:17 by aredouan         ###   ########.fr       */
+/*   Updated: 2025/10/28 17:35:43 by aredouan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -43,6 +43,7 @@ static int	alloc_free_tab(char **tab, size_t i, size_t j, size_t k)
 		{
 			free(tab[--k]);
 		}
+		free(tab);
 		return (1);
 	}
 	return (0);
@@ -82,6 +83,8 @@ char	**ft_split(char const *s, char c)
 	char	**tab;
 	int		tab_len;
 
+	if (!s)
+		return (NULL);
 	tab_len = count_(s, c);
 	tab = malloc((tab_len + 1) * sizeof(char *));
 	if (!tab)
@@ -100,6 +103,8 @@ char	**ft_split(char const *s, char c)
 // 	char	str1[] = "  hello word \"hello\" h ";
 // 	result = ft_split(str1, ' ');
 // 	i = 0;
+// 	if (!result)
+// 		return (0);
 // 	while (result[i])
 // 	{
 // 		printf("result[%d] = '%s'\n", i, result[i]);

@@ -6,7 +6,7 @@
 /*   By: aredouan <aredouan@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/15 17:54:02 by aredouan          #+#    #+#             */
-/*   Updated: 2025/10/21 17:35:44 by aredouan         ###   ########.fr       */
+/*   Updated: 2025/10/28 17:26:38 by aredouan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,6 +18,8 @@ char	*ft_strdup(const char *s)
 	char	*ptr;
 	size_t	len;
 
+	if (!s)
+		return (NULL);
 	i = 0;
 	while (s[i])
 		i++;

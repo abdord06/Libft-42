@@ -6,7 +6,7 @@
 /*   By: aredouan <aredouan@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/14 14:54:43 by aredouan          #+#    #+#             */
-/*   Updated: 2025/10/21 22:20:29 by aredouan         ###   ########.fr       */
+/*   Updated: 2025/10/28 18:53:49 by aredouan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -39,12 +39,12 @@ void	*ft_memmove(void *dest, const void *src, size_t n)
 	return (dest);
 }
 
+// #include <string.h>
 // int main(void)
 // {
 // 	char str[] = "Hello World";
-
-// 	memmove(str + 6, str, 1);
-
-// 	printf("%s\n", str);
+// 	char *str2;	
+// 	str2 = memmove(str + 2, str, 2);
+// 	printf("%s\n", str2);
 // 	return (0);
 // }

@@ -6,12 +6,11 @@
 /*   By: aredouan <aredouan@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/17 16:12:15 by aredouan          #+#    #+#             */
-/*   Updated: 2025/10/20 21:36:18 by aredouan         ###   ########.fr       */
+/*   Updated: 2025/10/24 18:42:52 by aredouan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
-#include <stdio.h>
 
 static int	count_digits(long n)
 {

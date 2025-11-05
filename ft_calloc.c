@@ -6,29 +6,24 @@
 /*   By: aredouan <aredouan@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/15 13:41:03 by aredouan          #+#    #+#             */
-/*   Updated: 2025/10/21 20:49:20 by aredouan         ###   ########.fr       */
+/*   Updated: 2025/10/28 19:52:42 by aredouan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stdlib.h>
+#include "libft.h"
+#include <stdint.h>
 
 void	*ft_calloc(size_t nmemb, size_t size)
 {
-	unsigned char	*ptr;
-	size_t			i;
-	size_t			max;
+	void	*ptr;
+	size_t	max;
 
-	max = nmemb * size;
-	if (nmemb != 0 && size > max / nmemb)
+	if (size != 0 && nmemb > SIZE_MAX / size)
 		return (NULL);
-	i = 0;
-	ptr = malloc (max);
+	max = nmemb * size;
+	ptr = malloc(max);
 	if (!ptr)
 		return (NULL);
-	while (i < nmemb * size)
-	{
-		ptr[i] = 0;
-		i++;
-	}
-	return ((void *)ptr);
+	ft_bzero(ptr, max);
+	return (ptr);
 }

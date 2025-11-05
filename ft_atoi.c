@@ -6,12 +6,11 @@
 /*   By: aredouan <aredouan@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/15 13:24:09 by aredouan          #+#    #+#             */
-/*   Updated: 2025/10/21 17:37:07 by aredouan         ###   ########.fr       */
+/*   Updated: 2025/10/24 18:44:00 by aredouan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stdio.h>
-#include <stdlib.h>
+#include "libft.h"
 
 static void	signe_check(const char *str, size_t *i, int *sign)
 {

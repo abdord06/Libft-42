@@ -6,11 +6,11 @@
 /*   By: aredouan <aredouan@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/15 16:47:18 by aredouan          #+#    #+#             */
-/*   Updated: 2025/10/18 18:32:43 by aredouan         ###   ########.fr       */
+/*   Updated: 2025/10/24 18:45:03 by aredouan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stdlib.h>
+#include "libft.h"
 // #include <stdio.h>
 
 int	ft_memcmp(const void *s1, const void *s2, size_t n)

@@ -6,9 +6,11 @@
 /*   By: aredouan <aredouan@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/14 16:04:14 by aredouan          #+#    #+#             */
-/*   Updated: 2025/10/14 16:10:15 by aredouan         ###   ########.fr       */
+/*   Updated: 2025/10/24 18:45:59 by aredouan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
+#include "libft.h"
 
 int	ft_toupper(int c)
 {

@@ -6,9 +6,11 @@
 /*   By: aredouan <aredouan@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/14 00:58:10 by aredouan          #+#    #+#             */
-/*   Updated: 2025/10/18 15:45:52 by aredouan         ###   ########.fr       */
+/*   Updated: 2025/10/24 18:43:43 by aredouan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
+#include "libft.h"
 
 int	ft_isalnum(int c)
 {

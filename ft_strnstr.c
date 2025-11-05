@@ -6,7 +6,7 @@
 /*   By: aredouan <aredouan@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/15 13:00:43 by aredouan          #+#    #+#             */
-/*   Updated: 2025/10/21 21:25:52 by aredouan         ###   ########.fr       */
+/*   Updated: 2025/10/28 18:38:54 by aredouan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,6 +18,8 @@ char	*ft_strnstr(const char *big, const char *little, size_t len)
 	size_t	j;
 
 	i = 0;
+	if (!big || !little)
+		return (NULL);
 	if (little[0] == '\0')
 		return ((char *)(big));
 	if (len > ft_strlen(big))
@@ -42,7 +44,7 @@ char	*ft_strnstr(const char *big, const char *little, size_t len)
 // {
 //     char *text = "Hello 42 Network";
 //     char *result;
-//     result = ft_strnstr(text, "ork", 20);
+//     result = ft_strnstr(text, "k", 30);
 //     if (result)
 //         printf("L9ina: %s\n", result);
 //     else
